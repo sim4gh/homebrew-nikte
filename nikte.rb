@@ -5,21 +5,21 @@
 class Nikte < Formula
   desc "Fast CLI for ephemeral content management"
   homepage "https://github.com/sim4gh/nikte-cli"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.11.0/nikte-cli_0.11.0_darwin_amd64.tar.gz"
-      sha256 "6fe6c06bbcdeec7826e4c3c5e978e46db54540e756d5c496af1f66d0dc312471"
+      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.12.0/nikte-cli_0.12.0_darwin_amd64.tar.gz"
+      sha256 "f6d39ae63191c121f30a2f2aea54f966d1f1d304e736338277eb4cba6db3810a"
 
       define_method(:install) do
         bin.install "nk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.11.0/nikte-cli_0.11.0_darwin_arm64.tar.gz"
-      sha256 "c7b9aabd76ea116f29ac80f4c1c3058f28974995abd511550cc97cba8c25c3e4"
+      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.12.0/nikte-cli_0.12.0_darwin_arm64.tar.gz"
+      sha256 "7cc7a69df7a672ea7e955cb1722f70a1bd23faf56d59d30af90171f37260cc4f"
 
       define_method(:install) do
         bin.install "nk"
@@ -29,15 +29,15 @@ class Nikte < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.11.0/nikte-cli_0.11.0_linux_amd64.tar.gz"
-      sha256 "4a942bf034c995c94b9f14e42a730440596588512a6a7d355dd287fe621f4cf0"
+      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.12.0/nikte-cli_0.12.0_linux_amd64.tar.gz"
+      sha256 "f4a23ca3f90b76327a881b4cd443e6b3ac6e668ddcb3894af178de5cdfce7023"
       define_method(:install) do
         bin.install "nk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.11.0/nikte-cli_0.11.0_linux_arm64.tar.gz"
-      sha256 "35d4a90b63ea5d9792ffdd493f6ba2dcb57db40f67ff73adb26cdbee7a0f0167"
+      url "https://github.com/sim4gh/nikte-cli/releases/download/v0.12.0/nikte-cli_0.12.0_linux_arm64.tar.gz"
+      sha256 "1add90009ac704f163420c665013ceebd88582fa991c8a11d0208d67436727e3"
       define_method(:install) do
         bin.install "nk"
       end
